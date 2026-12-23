@@ -188,6 +188,10 @@ header h1::first-letter{font:400 1.7em "Snell Roundhand","Great Vibes",cursive}
 .head img#logo{box-shadow:0 0 0 2px var(--oro)}
 #cresta{width:150px;height:auto;margin:-4px 0}
 @media(max-width:760px){#cresta{display:none}}
+/* sul telefono il titolo si rimpicciolisce e va a capo invece di uscire dallo schermo */
+.head h1{overflow-wrap:break-word}
+.head > div{min-width:0}
+@media(max-width:600px){header h1{font-size:clamp(19px,6.4vw,30px);letter-spacing:0}header h1::first-letter{font-size:1.4em}}
 nav{background:#4a080d;border-color:#b8913a}
 .tab,.tab small{color:#e9d3a4}.tab:hover{color:#fff}
 .tab[aria-selected=true]{color:#f4d47c;border-bottom-color:#f4d47c}
